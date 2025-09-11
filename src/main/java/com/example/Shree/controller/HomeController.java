@@ -14,4 +14,9 @@ public class HomeController {
     {
         return  "fff";
     }
+    //version 2
+    public int ref()
+    {
+        return 77;
+    }
 }

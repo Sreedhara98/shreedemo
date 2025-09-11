@@ -9,4 +9,9 @@ public class HomeController {
     public String getHi(){
         return "hello world";
     }
+    //version 1
+    public String hhd()
+    {
+        return  "fff";
+    }
 }
